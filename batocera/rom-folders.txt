@@ -1,0 +1,34 @@
+# Dossiers Batocera principaux utilisés par ce projet
+nes
+fds
+snes
+satellaview
+gameandwatch
+gb
+gbc
+gba
+pokemini
+virtualboy
+n64
+n64dd
+nds
+gamecube
+wii
+psx
+psp
+easyrpg
+ports
+
+# Autres systèmes intéressants sur Pi 5
+mastersystem
+megadrive
+megacd
+pcengine
+pcenginecd
+neogeo
+mame
+fbneo
+dreamcast
+saturn
+scummvm
+dos

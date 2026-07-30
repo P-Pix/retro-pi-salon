@@ -1,0 +1,7 @@
+# Un profil technique par ligne.
+# Autorisés : lettres non accentuées, chiffres, tiret, underscore.
+# Le premier profil reçoit les sauvegardes déjà présentes lors de l'installation.
+
+joueur1
+joueur2
+invite
